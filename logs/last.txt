@@ -1,22 +1,22 @@
-run 46103157367 2026-11-28T03:41:24Z
-Tema: Pensada para el móvil: la web se ve y funciona perfecta en el teléfono, rápida y fácil de usar con una mano. Comparamos una web mal adaptada con una bien hecha. | escenas: 8 | historias: 3 | post: no
+run 46220652910 2026-11-29T03:38:11Z
+Tema: Que te encuentren en Google: una web bien estructurada con tus datos, horarios y ubicación para que te encuentren cuando buscan tu tipo de negocio en tu zona | escenas: 9 | historias: 3 | post: no
 paso: voz
 paso: render
 paso: audio
 paso: codificar
 Vídeo listo: {
-  file: '/home/runner/work/falbek-reels/falbek-reels/files/0b4c6e33e31d3a8b.mp4',
-  seconds: 36.5,
-  frames: 1095
+  file: '/home/runner/work/falbek-reels/falbek-reels/files/302ebedc086aa0b5.mp4',
+  seconds: 43.3,
+  frames: 1298
 }
 Imágenes listas: 3 historias, 0 diapositivas
-Disponible: https://usonenaut-lab.github.io/falbek-reels/videos/0b4c6e33e31d3a8b.mp4 video/mp4 8223221
-Disponible: https://usonenaut-lab.github.io/falbek-reels/media/0b4c6e33e31d3a8b/story1.jpg image/jpeg 88199
-Disponible: https://usonenaut-lab.github.io/falbek-reels/media/0b4c6e33e31d3a8b/story2.jpg image/jpeg 126237
-Disponible: https://usonenaut-lab.github.io/falbek-reels/media/0b4c6e33e31d3a8b/story3.jpg image/jpeg 121570
-Plan de hoy: {"day":6,"postDay":false,"reel_ig":"2026-11-28T10:30:00","reel_tt":"2026-11-28T18:00:00","post":"2026-11-28T15:00:00","stories":["2026-11-28T15:00:00","2026-11-28T17:30:00","2026-11-28T20:00:00"]}
-Enviado a Make: reel 2026-11-28T10:30:00
-Enviado a Make: story 2026-11-28T15:00:00
-Enviado a Make: story 2026-11-28T17:30:00
-Enviado a Make: story 2026-11-28T20:00:00
+Disponible: https://usonenaut-lab.github.io/falbek-reels/videos/302ebedc086aa0b5.mp4 video/mp4 9546445
+Disponible: https://usonenaut-lab.github.io/falbek-reels/media/302ebedc086aa0b5/story1.jpg image/jpeg 91109
+Disponible: https://usonenaut-lab.github.io/falbek-reels/media/302ebedc086aa0b5/story2.jpg image/jpeg 110385
+Disponible: https://usonenaut-lab.github.io/falbek-reels/media/302ebedc086aa0b5/story3.jpg image/jpeg 101961
+Plan de hoy: {"day":7,"postDay":false,"reel_ig":"2026-11-29T09:45:00","reel_tt":"2026-11-29T12:00:00","post":"2026-11-29T13:30:00","stories":["2026-11-29T13:30:00","2026-11-29T16:38:00","2026-11-29T19:46:00"]}
+Enviado a Make: reel 2026-11-29T09:45:00
+Enviado a Make: story 2026-11-29T13:30:00
+Enviado a Make: story 2026-11-29T16:38:00
+Enviado a Make: story 2026-11-29T19:46:00
 Todo enviado a Make

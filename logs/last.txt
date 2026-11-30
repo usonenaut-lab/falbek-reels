@@ -1,22 +1,28 @@
-run 46220652910 2026-11-29T03:38:11Z
-Tema: Que te encuentren en Google: una web bien estructurada con tus datos, horarios y ubicación para que te encuentren cuando buscan tu tipo de negocio en tu zona | escenas: 9 | historias: 3 | post: no
+run 46347474317 2026-11-30T03:43:57Z
+Tema: Web en varios idiomas: castellano, euskera e inglés, para vecinos y visitantes | escenas: 9 | historias: 3 | post: 5 diapositivas
 paso: voz
 paso: render
 paso: audio
 paso: codificar
 Vídeo listo: {
-  file: '/home/runner/work/falbek-reels/falbek-reels/files/302ebedc086aa0b5.mp4',
-  seconds: 43.3,
-  frames: 1298
+  file: '/home/runner/work/falbek-reels/falbek-reels/files/f02244f2ab9a9620.mp4',
+  seconds: 45.6,
+  frames: 1368
 }
-Imágenes listas: 3 historias, 0 diapositivas
-Disponible: https://usonenaut-lab.github.io/falbek-reels/videos/302ebedc086aa0b5.mp4 video/mp4 9546445
-Disponible: https://usonenaut-lab.github.io/falbek-reels/media/302ebedc086aa0b5/story1.jpg image/jpeg 91109
-Disponible: https://usonenaut-lab.github.io/falbek-reels/media/302ebedc086aa0b5/story2.jpg image/jpeg 110385
-Disponible: https://usonenaut-lab.github.io/falbek-reels/media/302ebedc086aa0b5/story3.jpg image/jpeg 101961
-Plan de hoy: {"day":7,"postDay":false,"reel_ig":"2026-11-29T09:45:00","reel_tt":"2026-11-29T12:00:00","post":"2026-11-29T13:30:00","stories":["2026-11-29T13:30:00","2026-11-29T16:38:00","2026-11-29T19:46:00"]}
-Enviado a Make: reel 2026-11-29T09:45:00
-Enviado a Make: story 2026-11-29T13:30:00
-Enviado a Make: story 2026-11-29T16:38:00
-Enviado a Make: story 2026-11-29T19:46:00
+Imágenes listas: 3 historias, 5 diapositivas
+Disponible: https://usonenaut-lab.github.io/falbek-reels/videos/f02244f2ab9a9620.mp4 video/mp4 9818115
+Disponible: https://usonenaut-lab.github.io/falbek-reels/media/f02244f2ab9a9620/story1.jpg image/jpeg 101958
+Disponible: https://usonenaut-lab.github.io/falbek-reels/media/f02244f2ab9a9620/story2.jpg image/jpeg 113330
+Disponible: https://usonenaut-lab.github.io/falbek-reels/media/f02244f2ab9a9620/story3.jpg image/jpeg 102110
+Disponible: https://usonenaut-lab.github.io/falbek-reels/media/f02244f2ab9a9620/post1.jpg image/jpeg 90251
+Disponible: https://usonenaut-lab.github.io/falbek-reels/media/f02244f2ab9a9620/post2.jpg image/jpeg 84582
+Disponible: https://usonenaut-lab.github.io/falbek-reels/media/f02244f2ab9a9620/post3.jpg image/jpeg 93321
+Disponible: https://usonenaut-lab.github.io/falbek-reels/media/f02244f2ab9a9620/post4.jpg image/jpeg 90785
+Disponible: https://usonenaut-lab.github.io/falbek-reels/media/f02244f2ab9a9620/post5.jpg image/jpeg 90222
+Plan de hoy: {"day":1,"postDay":true,"reel_ig":"2026-11-30T07:30:00","reel_tt":"2026-11-30T13:00:00","post":"2026-11-30T12:15:00","stories":["2026-11-30T12:35:00","2026-11-30T16:18:00","2026-11-30T20:00:00"]}
+Enviado a Make: reel 2026-11-30T07:30:00
+Enviado a Make: post 2026-11-30T12:15:00
+Enviado a Make: story 2026-11-30T12:35:00
+Enviado a Make: story 2026-11-30T16:18:00
+Enviado a Make: story 2026-11-30T20:00:00
 Todo enviado a Make

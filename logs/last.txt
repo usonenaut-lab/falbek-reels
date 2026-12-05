@@ -1,28 +1,22 @@
-run 47259683401 2026-12-04T03:39:48Z
-Tema: Tus clientes, tus datos: contacto directo y control de tus reservas, sin intermediarios | escenas: 10 | historias: 3 | post: 5 diapositivas
+run 47473610585 2026-12-05T03:37:51Z
+Tema: Mitos sobre tener web: 'Con Instagram basta' | escenas: 8 | historias: 3 | post: no
 paso: voz
 paso: render
 paso: audio
 paso: codificar
 Vídeo listo: {
-  file: '/home/runner/work/falbek-reels/falbek-reels/files/dd012c6f2a0e418f.mp4',
-  seconds: 48,
-  frames: 1439
+  file: '/home/runner/work/falbek-reels/falbek-reels/files/0ccf6513d0771d2d.mp4',
+  seconds: 36.3,
+  frames: 1090
 }
-Imágenes listas: 3 historias, 5 diapositivas
-Disponible: https://usonenaut-lab.github.io/falbek-reels/videos/dd012c6f2a0e418f.mp4 video/mp4 10506436
-Disponible: https://usonenaut-lab.github.io/falbek-reels/media/dd012c6f2a0e418f/story1.jpg image/jpeg 87906
-Disponible: https://usonenaut-lab.github.io/falbek-reels/media/dd012c6f2a0e418f/story2.jpg image/jpeg 109701
-Disponible: https://usonenaut-lab.github.io/falbek-reels/media/dd012c6f2a0e418f/story3.jpg image/jpeg 99713
-Disponible: https://usonenaut-lab.github.io/falbek-reels/media/dd012c6f2a0e418f/post1.jpg image/jpeg 83670
-Disponible: https://usonenaut-lab.github.io/falbek-reels/media/dd012c6f2a0e418f/post2.jpg image/jpeg 89282
-Disponible: https://usonenaut-lab.github.io/falbek-reels/media/dd012c6f2a0e418f/post3.jpg image/jpeg 108152
-Disponible: https://usonenaut-lab.github.io/falbek-reels/media/dd012c6f2a0e418f/post4.jpg image/jpeg 101432
-Disponible: https://usonenaut-lab.github.io/falbek-reels/media/dd012c6f2a0e418f/post5.jpg image/jpeg 92102
-Plan de hoy: {"day":5,"postDay":true,"reel_ig":"2026-12-04T07:00:00","reel_tt":"2026-12-04T12:00:00","post":"2026-12-04T11:45:00","stories":["2026-12-04T12:05:00","2026-12-04T15:10:00","2026-12-04T18:15:00"]}
-Enviado a Make: reel 2026-12-04T07:00:00
-Enviado a Make: post 2026-12-04T11:45:00
-Enviado a Make: story 2026-12-04T12:05:00
-Enviado a Make: story 2026-12-04T15:10:00
-Enviado a Make: story 2026-12-04T18:15:00
+Imágenes listas: 3 historias, 0 diapositivas
+Disponible: https://usonenaut-lab.github.io/falbek-reels/videos/0ccf6513d0771d2d.mp4 video/mp4 8579750
+Disponible: https://usonenaut-lab.github.io/falbek-reels/media/0ccf6513d0771d2d/story1.jpg image/jpeg 85845
+Disponible: https://usonenaut-lab.github.io/falbek-reels/media/0ccf6513d0771d2d/story2.jpg image/jpeg 108967
+Disponible: https://usonenaut-lab.github.io/falbek-reels/media/0ccf6513d0771d2d/story3.jpg image/jpeg 94312
+Plan de hoy: {"day":6,"postDay":false,"reel_ig":"2026-12-05T10:30:00","reel_tt":"2026-12-05T18:00:00","post":"2026-12-05T15:00:00","stories":["2026-12-05T15:00:00","2026-12-05T17:30:00","2026-12-05T20:00:00"]}
+Enviado a Make: reel 2026-12-05T10:30:00
+Enviado a Make: story 2026-12-05T15:00:00
+Enviado a Make: story 2026-12-05T17:30:00
+Enviado a Make: story 2026-12-05T20:00:00
 Todo enviado a Make

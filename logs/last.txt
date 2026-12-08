@@ -1,22 +1,22 @@
-run 47742829533 2026-12-07T03:40:40Z
-Tema: Reservas 24 horas: tus clientes reservan solos desde el móvil, a cualquier hora y sin llamar | escenas: 9 | historias: 3 | post: no
+run 47979295125 2026-12-08T03:39:11Z
+Tema: Recordatorio automático: el cliente recibe un aviso y confirma o cancela con un toque, y así hay menos plantones. | escenas: 9 | historias: 3 | post: no
 paso: voz
 paso: render
 paso: audio
 paso: codificar
 Vídeo listo: {
-  file: '/home/runner/work/falbek-reels/falbek-reels/files/5cb7e323420b0c11.mp4',
-  seconds: 41.2,
-  frames: 1235
+  file: '/home/runner/work/falbek-reels/falbek-reels/files/699ff23cbf215315.mp4',
+  seconds: 43.8,
+  frames: 1315
 }
 Imágenes listas: 3 historias, 0 diapositivas
-Disponible: https://usonenaut-lab.github.io/falbek-reels/videos/5cb7e323420b0c11.mp4 video/mp4 9522453
-Disponible: https://usonenaut-lab.github.io/falbek-reels/media/5cb7e323420b0c11/story1.jpg image/jpeg 101252
-Disponible: https://usonenaut-lab.github.io/falbek-reels/media/5cb7e323420b0c11/story2.jpg image/jpeg 116623
-Disponible: https://usonenaut-lab.github.io/falbek-reels/media/5cb7e323420b0c11/story3.jpg image/jpeg 110211
-Plan de hoy: {"day":1,"postDay":true,"reel_ig":"2026-12-07T07:30:00","reel_tt":"2026-12-07T13:00:00","post":"2026-12-07T12:15:00","stories":["2026-12-07T12:15:00","2026-12-07T16:08:00","2026-12-07T20:00:00"]}
-Enviado a Make: reel 2026-12-07T07:30:00
-Enviado a Make: story 2026-12-07T12:15:00
-Enviado a Make: story 2026-12-07T16:08:00
-Enviado a Make: story 2026-12-07T20:00:00
+Disponible: https://usonenaut-lab.github.io/falbek-reels/videos/699ff23cbf215315.mp4 video/mp4 9759258
+Disponible: https://usonenaut-lab.github.io/falbek-reels/media/699ff23cbf215315/story1.jpg image/jpeg 106821
+Disponible: https://usonenaut-lab.github.io/falbek-reels/media/699ff23cbf215315/story2.jpg image/jpeg 117384
+Disponible: https://usonenaut-lab.github.io/falbek-reels/media/699ff23cbf215315/story3.jpg image/jpeg 116351
+Plan de hoy: {"day":2,"postDay":false,"reel_ig":"2026-12-08T08:15:00","reel_tt":"2026-12-08T09:00:00","post":"2026-12-08T13:00:00","stories":["2026-12-08T13:00:00","2026-12-08T16:15:00","2026-12-08T19:30:00"]}
+Enviado a Make: reel 2026-12-08T08:15:00
+Enviado a Make: story 2026-12-08T13:00:00
+Enviado a Make: story 2026-12-08T16:15:00
+Enviado a Make: story 2026-12-08T19:30:00
 Todo enviado a Make

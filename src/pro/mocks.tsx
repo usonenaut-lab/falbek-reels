@@ -40,7 +40,7 @@ export const BookingUI: React.FC<{sel?: number; press?: number; done?: number; n
       </div>
       <Tap x={238} y={808} at={press} />
       <div style={{position: 'absolute', inset: 0, background: '#fff', opacity: d, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: 18, pointerEvents: 'none'}}>
-        <div style={{width: 150, height: 150, borderRadius: '50%', background: T.green, display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${0.6 + 0.4 * d})`}}><Icon name="check" size={84} color="#fff" sw={3} /></div>
+        <div style={{position: 'relative', width: 150, height: 150, borderRadius: '50%', background: T.green, display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${0.6 + 0.4 * d})`}}><div style={{position: 'absolute', inset: -((ease(f, done + 6, 26)) * 70), borderRadius: '50%', border: `4px solid rgba(16,185,129,${0.5 * (1 - ease(f, done + 6, 26))})`}} /><svg width={84} height={84} viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth={3} strokeLinecap="round" strokeLinejoin="round"><path d="M5 12.5l4.5 4.5L19 7" strokeDasharray={30} strokeDashoffset={30 * (1 - ease(f, done + 8, 14))} /></svg></div>
         <div style={{fontWeight: 800, fontSize: 40, letterSpacing: '-0.03em', marginTop: 12}}>Reserva confirmada</div>
         <div style={{fontWeight: 500, fontSize: 26, color: T.gray}}>Mesa para 4 · 21:30</div>
       </div>
@@ -86,7 +86,7 @@ export const AdminUI: React.FC<{newAt?: number}> = ({newAt = 60}) => {
         <Icon name="cal" size={32} color={T.blue} /><Icon name="users" size={32} color={T.gray2} /><Icon name="chart" size={32} color={T.gray2} />
       </div>
       <div style={{flex: 1, padding: '34px 40px'}}>
-        <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'center'}}><div style={{fontWeight: 800, fontSize: 38, letterSpacing: '-0.03em'}}>Reservas de hoy</div><div style={{fontWeight: 600, fontSize: 22, color: T.gray}}>Lunes 19</div></div>
+        <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'center'}}><div style={{fontWeight: 800, fontSize: 38, letterSpacing: '-0.03em'}}>Reservas de hoy</div><div style={{padding: '8px 18px', borderRadius: 999, background: '#e8f0ff', color: T.blue, fontWeight: 800, fontSize: 22}}>Hoy · {18 + Math.round(n * 6)} reservas</div></div>
         <div style={{marginTop: 26, borderRadius: 24, background: '#fff', boxShadow: '0 8px 24px rgba(15,23,42,0.06)', overflow: 'hidden'}}>
           <div style={{height: 82 * n, overflow: 'hidden', opacity: n}}>
             <div style={{height: 82, display: 'flex', alignItems: 'center', padding: '0 28px', background: '#eef4ff', borderBottom: '1px solid #e8ebf2', fontWeight: 600, fontSize: 26}}>
@@ -107,8 +107,12 @@ export const AdminUI: React.FC<{newAt?: number}> = ({newAt = 60}) => {
 };
 
 // Ventana de navegador con una web de ejemplo (contenido 872 × 812 aprox.)
-export const BrowserUI: React.FC<{name?: string; title?: string; accentWord?: string; cta?: string}> = ({name = 'Tu restaurante', title = 'Cocina de siempre, en tu mesa.', cta = 'Reservar mesa'}) => {
+export const BrowserUI: React.FC<{name?: string; title?: string; accentWord?: string; cta?: string; dur?: number}> = ({name = 'Tu restaurante', title = 'Cocina de siempre, en tu mesa.', cta = 'Reservar mesa', dur = 120}) => {
   const f = useCurrentFrame();
+  const c0 = dur * 0.32, c1 = dur * 0.55;
+  const cm = ease(f, c0, c1 - c0, smooth);
+  const click = f >= c1 && f < c1 + 8 ? 0.94 : 1;
+  const rip = ease(f, c1, 18);
   const h = ease(f, 14, 24), b = ease(f, 34, 22), sc = ease(f, 0, 240) * 60;
   return (
     <div style={{position: 'absolute', inset: 0, background: '#fff', fontFamily: FONT, color: T.ink}}>
@@ -121,7 +125,7 @@ export const BrowserUI: React.FC<{name?: string; title?: string; accentWord?: st
         <div style={{padding: '50px 40px 0', display: 'flex', alignItems: 'center', gap: 20}}>
           <div style={{flex: 1, opacity: h, transform: `translateY(${(1 - h) * 24}px)`}}>
             <div style={{fontWeight: 800, fontSize: 64, lineHeight: 1.03, letterSpacing: '-0.04em'}}>{title}</div>
-            <div style={{marginTop: 30, display: 'inline-block', padding: '20px 34px', borderRadius: 18, background: T.blue, color: '#fff', fontWeight: 700, fontSize: 26, opacity: b, transform: `scale(${0.9 + 0.1 * b})`}}>{cta}</div>
+            <div style={{position: 'relative', marginTop: 30, display: 'inline-block'}}><div style={{padding: '20px 34px', borderRadius: 18, background: T.blue, color: '#fff', fontWeight: 700, fontSize: 26, opacity: b, transform: `scale(${(0.9 + 0.1 * b) * click})`, boxShadow: '0 14px 30px rgba(26,109,245,0.35)'}}>{cta}</div>{f >= c1 && f < c1 + 20 && <div style={{position: 'absolute', left: 90 - 40, top: 34 - 40, width: 80, height: 80, borderRadius: '50%', background: 'rgba(26,109,245,0.25)', transform: `scale(${0.4 + 1.4 * rip})`, opacity: 1 - rip}} />}<svg width={46} height={46} viewBox="0 0 24 24" style={{position: 'absolute', left: 80 + (1 - cm) * 300, top: 34 + (1 - cm) * 230, opacity: ease(f, c0 - 6, 8), filter: 'drop-shadow(0 6px 8px rgba(0,0,0,0.3))'}}><path d="M5 3l14 8-6 2 4 7-3 1-4-7-5 4z" fill="#0b1020" stroke="#fff" strokeWidth={1.4} strokeLinejoin="round" /></svg></div>
           </div>
           <div style={{width: 220, height: 220, borderRadius: '50%', background: `linear-gradient(135deg, ${T.blue3}, ${T.green})`, opacity: h}} />
         </div>

@@ -1,22 +1,13 @@
-run 48464859199 2026-12-10T03:39:11Z
-Tema: Panel de gestión: todas las reservas del día de un vistazo, confirmas o cancelas y llevas el control sin papeles. | escenas: 8 | historias: 3 | post: no
+run 48641274824 2026-12-10T20:58:58Z
+Tema: MUESTRA visual | escenas: 11 | historias: 0 | post: no
 paso: voz
 paso: render
 paso: audio
 paso: codificar
 Vídeo listo: {
-  file: '/home/runner/work/falbek-reels/falbek-reels/files/d382aa1a90e21225.mp4',
-  seconds: 36.9,
-  frames: 1106
+  file: '/home/runner/work/falbek-reels/falbek-reels/files/b999c81bcc52b87d.mp4',
+  seconds: 37.6,
+  frames: 1128
 }
-Imágenes listas: 3 historias, 0 diapositivas
-Disponible: https://usonenaut-lab.github.io/falbek-reels/videos/d382aa1a90e21225.mp4 video/mp4 8341056
-Disponible: https://usonenaut-lab.github.io/falbek-reels/media/d382aa1a90e21225/story1.jpg image/jpeg 90119
-Disponible: https://usonenaut-lab.github.io/falbek-reels/media/d382aa1a90e21225/story2.jpg image/jpeg 116314
-Disponible: https://usonenaut-lab.github.io/falbek-reels/media/d382aa1a90e21225/story3.jpg image/jpeg 103009
-Plan de hoy: {"day":4,"postDay":false,"reel_ig":"2026-12-10T08:00:00","reel_tt":"2026-12-10T16:00:00","post":"2026-12-10T13:46:00","stories":["2026-12-10T13:46:00","2026-12-10T17:08:00","2026-12-10T20:30:00"]}
-Enviado a Make: reel 2026-12-10T08:00:00
-Enviado a Make: story 2026-12-10T13:46:00
-Enviado a Make: story 2026-12-10T17:08:00
-Enviado a Make: story 2026-12-10T20:30:00
-Todo enviado a Make
+Disponible: https://usonenaut-lab.github.io/falbek-reels/videos/b999c81bcc52b87d.mp4 video/mp4 11904739
+DRY_RUN: no se avisa a Make

@@ -1,13 +1,27 @@
-run 48641274824 2026-12-10T20:58:58Z
-Tema: MUESTRA visual | escenas: 11 | historias: 0 | post: no
+run 48706265688 2026-12-11T03:43:18Z
+Tema: Pensada para el móvil: web perfecta en el teléfono, rápida y fácil de usar con una mano. Comparativa entre una web mal adaptada y una bien hecha. | escenas: 9 | historias: 3 | post: 4 diapositivas
 paso: voz
 paso: render
 paso: audio
 paso: codificar
 Vídeo listo: {
-  file: '/home/runner/work/falbek-reels/falbek-reels/files/b999c81bcc52b87d.mp4',
-  seconds: 37.6,
-  frames: 1128
+  file: '/home/runner/work/falbek-reels/falbek-reels/files/15e9d289e7996c00.mp4',
+  seconds: 52.7,
+  frames: 1582
 }
-Disponible: https://usonenaut-lab.github.io/falbek-reels/videos/b999c81bcc52b87d.mp4 video/mp4 11904739
-DRY_RUN: no se avisa a Make
+Imágenes listas: 3 historias, 4 diapositivas
+Disponible: https://usonenaut-lab.github.io/falbek-reels/videos/15e9d289e7996c00.mp4 video/mp4 11088714
+Disponible: https://usonenaut-lab.github.io/falbek-reels/media/15e9d289e7996c00/story1.jpg image/jpeg 88706
+Disponible: https://usonenaut-lab.github.io/falbek-reels/media/15e9d289e7996c00/story2.jpg image/jpeg 119792
+Disponible: https://usonenaut-lab.github.io/falbek-reels/media/15e9d289e7996c00/story3.jpg image/jpeg 118807
+Disponible: https://usonenaut-lab.github.io/falbek-reels/media/15e9d289e7996c00/post1.jpg image/jpeg 97704
+Disponible: https://usonenaut-lab.github.io/falbek-reels/media/15e9d289e7996c00/post2.jpg image/jpeg 106884
+Disponible: https://usonenaut-lab.github.io/falbek-reels/media/15e9d289e7996c00/post3.jpg image/jpeg 87715
+Disponible: https://usonenaut-lab.github.io/falbek-reels/media/15e9d289e7996c00/post4.jpg image/jpeg 93185
+Plan de hoy: {"day":5,"postDay":true,"reel_ig":"2026-12-11T07:00:00","reel_tt":"2026-12-11T12:00:00","post":"2026-12-11T11:45:00","stories":["2026-12-11T12:05:00","2026-12-11T15:10:00","2026-12-11T18:15:00"]}
+Enviado a Make: reel 2026-12-11T07:00:00
+Enviado a Make: post 2026-12-11T11:45:00
+Enviado a Make: story 2026-12-11T12:05:00
+Enviado a Make: story 2026-12-11T15:10:00
+Enviado a Make: story 2026-12-11T18:15:00
+Todo enviado a Make

@@ -83,7 +83,7 @@ export const SceneView: React.FC<{s: SceneSpec; dur: number; steps: StepDef[]}> 
       return <>
         <Headline lines={lines} delay={10} size={size} top={320} />
         {sub(560)}
-        <Shell x={90} y={690} w={900} h={820} r={34} bezel={10} delay={14} rot={0}><BrowserUI name={name} title={s.site_title} cta={s.site_cta} /></Shell>
+        <Shell x={90} y={690} w={900} h={820} r={34} bezel={10} delay={14} rot={0}><BrowserUI name={name} title={s.site_title} cta={s.site_cta} dur={dur} /></Shell>
         {chipsFor(s, [{right: 40, y: 640}, {x: 40, y: 1480}], 56)}
       </>;
     }

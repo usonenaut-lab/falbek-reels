@@ -1,5 +1,5 @@
 import React, {useContext} from 'react';
-import {AbsoluteFill, interpolate, interpolateColors, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, Sequence, interpolate, interpolateColors, spring, useCurrentFrame} from 'remotion';
 import {ACCENT, BgCtx, BgKey, FONT, SUB, SceneDef, StepDef, T, TEXT, W, H, bgColors, clampX, ease, inOut, isLight, lightMix, smooth} from './tokens';
 
 export const Icon: React.FC<{name: string; size?: number; color?: string; sw?: number}> = ({name, size = 28, color = 'currentColor', sw = 2}) => {
@@ -24,10 +24,23 @@ export const Icon: React.FC<{name: string; size?: number; color?: string; sw?: n
 export const Backdrop: React.FC<{scenes: SceneDef[]; total: number}> = ({scenes, total}) => {
   const f = useCurrentFrame();
   const c = bgColors(f, scenes, total);
+  const mix = lightMix(f, scenes, total);
+  const dot = interpolateColors(mix, [0, 1], ['rgba(255,255,255,0.13)', 'rgba(15,23,42,0.09)']);
+  const ring = interpolateColors(mix, [0, 1], ['rgba(125,184,255,0.22)', 'rgba(26,109,245,0.18)']);
+  const fill = interpolateColors(mix, [0, 1], ['rgba(125,184,255,0.55)', 'rgba(26,109,245,0.45)']);
+  const mask = 'radial-gradient(ellipse at 50% 46%, #000 20%, transparent 76%)';
   return (
     <AbsoluteFill style={{background: c.base}}>
       <div style={{position: 'absolute', width: 1500, height: 1500, left: -560 + Math.sin(f / 70) * 120, top: -200 + Math.cos(f / 85) * 140, borderRadius: '50%', background: `radial-gradient(circle, ${c.g1} 0%, rgba(0,0,0,0) 62%)`}} />
       <div style={{position: 'absolute', width: 1500, height: 1500, left: 200 + Math.cos(f / 90) * 120, top: 700 + Math.sin(f / 75) * 140, borderRadius: '50%', background: `radial-gradient(circle, ${c.g2} 0%, rgba(0,0,0,0) 62%)`}} />
+      <div style={{position: 'absolute', inset: -90, backgroundImage: `radial-gradient(${dot} 2.4px, transparent 2.9px)`, backgroundSize: '68px 68px', backgroundPosition: `${f * 0.45}px ${f * 0.28}px`, WebkitMaskImage: mask, maskImage: mask}} />
+      <svg width={W} height={H} style={{position: 'absolute', left: 0, top: 0}}>
+        <circle cx={150 + Math.sin(f / 80) * 70} cy={560 + Math.cos(f / 95) * 60} r={300} fill="none" stroke={ring} strokeWidth={2} strokeDasharray="4 16" />
+        <circle cx={950 + Math.cos(f / 70) * 60} cy={1380 + Math.sin(f / 85) * 70} r={380} fill="none" stroke={ring} strokeWidth={2} />
+        <circle cx={880 + Math.sin(f / 40) * 40} cy={420 + Math.cos(f / 52) * 50} r={9} fill={fill} />
+        <circle cx={140 + Math.cos(f / 46) * 50} cy={1500 + Math.sin(f / 60) * 40} r={13} fill={fill} />
+        <circle cx={540 + Math.sin(f / 33) * 220} cy={1700 + Math.cos(f / 33) * 40} r={7} fill={fill} />
+      </svg>
     </AbsoluteFill>
   );
 };
@@ -54,8 +67,16 @@ export const Headline: React.FC<{lines: Word[][]; delay?: number; size?: number;
       {lines.map((ln, li) => (
         <div key={li} style={{display: 'flex', justifyContent: 'center', gap: size * 0.26, flexWrap: 'nowrap', lineHeight: 1.04}}>
           {ln.flatMap((seg) => seg.t.split(' ').map((w) => ({w, a: seg.a}))).map((o, wi) => {
-            const p = ease(f, delay + (n++) * 3.5, 18);
-            return <span key={wi} style={{display: 'inline-block', fontWeight: 800, fontSize: size, letterSpacing: '-0.035em', color: o.a ? ACCENT[bg] : TEXT[bg], opacity: p, transform: `translateY(${(1 - p) * 26}px)`, filter: p < 1 ? `blur(${(1 - p) * 9}px)` : undefined}}>{o.w}</span>;
+            const at = delay + (n++) * 3.5;
+            const p = ease(f, at, 14);
+            const sp = spring({frame: f - at, fps: 30, config: {damping: 13, stiffness: 150, mass: 0.7}});
+            const u = ease(f, at + 9, 16);
+            return (
+              <span key={wi} style={{position: 'relative', display: 'inline-block', fontWeight: 800, fontSize: size, letterSpacing: '-0.035em', color: o.a ? ACCENT[bg] : TEXT[bg], opacity: p, transform: `translateY(${(1 - sp) * 46}px) scale(${0.86 + 0.14 * sp}) rotate(${(1 - sp) * -3}deg)`, filter: p < 1 ? `blur(${(1 - p) * 8}px)` : undefined}}>
+                {o.w}
+                {o.a && <span style={{position: 'absolute', left: '3%', right: '3%', bottom: size * 0.02, height: size * 0.1, borderRadius: 99, background: ACCENT[bg], opacity: 0.32, transform: `scaleX(${u})`, transformOrigin: 'left center', zIndex: -1}} />}
+              </span>
+            );
           })}
         </div>
       ))}
@@ -76,7 +97,7 @@ export const Chip: React.FC<{text: string; icon?: string; x?: number; right?: nu
   const light = isLight(bg);
   const dot = tone === 'good' ? T.green : tone === 'bad' ? T.warm : ACCENT[bg] === '#ffffff' ? T.blue : ACCENT[bg];
   return (
-    <div style={{position: 'absolute', ...(right !== undefined ? {right} : {left: x ?? 0}), top: y + Math.sin(f / 22 + seed) * 7, opacity: p, transform: `translateY(${(1 - p) * 30}px) rotate(${rot}deg) scale(${0.92 + 0.08 * p})`, display: 'flex', alignItems: 'center', gap: 12, padding: '14px 26px 14px 16px', borderRadius: 999, background: light ? '#fff' : 'rgba(255,255,255,0.1)', border: light ? '1px solid rgba(15,23,42,0.06)' : '1px solid rgba(255,255,255,0.18)', boxShadow: light ? '0 14px 36px rgba(15,23,42,0.13)' : 'none', fontWeight: 600, fontSize: 30, color: light ? T.ink : '#fff', whiteSpace: 'nowrap'}}>
+    <div style={{position: 'absolute', ...(right !== undefined ? {right: right - Math.sin(f / 37 + seed) * 9} : {left: (x ?? 0) + Math.sin(f / 37 + seed) * 9}), top: y + Math.sin(f / 22 + seed) * 11, opacity: p, transform: `translateY(${(1 - p) * 30}px) rotate(${rot}deg) scale(${0.92 + 0.08 * p})`, display: 'flex', alignItems: 'center', gap: 12, padding: '14px 26px 14px 16px', borderRadius: 999, background: light ? '#fff' : 'rgba(255,255,255,0.1)', border: light ? '1px solid rgba(15,23,42,0.06)' : '1px solid rgba(255,255,255,0.18)', boxShadow: light ? '0 14px 36px rgba(15,23,42,0.13)' : 'none', fontWeight: 600, fontSize: 30, color: light ? T.ink : '#fff', whiteSpace: 'nowrap'}}>
       <div style={{width: 40, height: 40, borderRadius: '50%', background: dot, display: 'flex', alignItems: 'center', justifyContent: 'center'}}><Icon name={icon || 'check'} size={22} color="#fff" sw={2.6} /></div>
       {text}
     </div>
@@ -122,8 +143,8 @@ export const Shell: React.FC<{x: number; y: number; w: number; h: number; r: num
   const drift = Math.sin(f / 38) * 9;
   const zoom = 1 + Math.min(f, 200) * 0.00012;
   return (
-    <div style={{position: 'absolute', left: x, top: y + (1 - p) * 140 + drift, width: w, height: h, borderRadius: r, background: '#0d0f14', border: '2px solid #2b3040', boxShadow: '0 50px 90px rgba(15,23,42,0.28)', opacity: Math.min(1, p * 2), transform: `rotate(${rot * (1 - p * 0.6)}deg) scale(${(0.95 + 0.05 * p) * zoom})`}}>
-      <div style={{position: 'absolute', left: bezel, top: bezel, right: bezel, bottom: bezel, borderRadius: r - bezel, overflow: 'hidden', background: '#fff'}}>{children}</div>
+    <div style={{position: 'absolute', left: x, top: y + (1 - p) * 140 + drift, width: w, height: h, borderRadius: r, background: '#0d0f14', border: '2px solid #2b3040', boxShadow: '0 50px 90px rgba(15,23,42,0.28)', opacity: Math.min(1, p * 2), transform: `perspective(2400px) rotateX(${Math.cos(f / 70) * 2.6}deg) rotateY(${Math.sin(f / 55) * 5.5}deg) rotate(${rot * (1 - p * 0.6)}deg) scale(${(0.95 + 0.05 * p) * zoom})`}}>
+      <div style={{position: 'absolute', left: bezel, top: bezel, right: bezel, bottom: bezel, borderRadius: r - bezel, overflow: 'hidden', background: '#fff'}}>{children}<div style={{position: 'absolute', inset: 0, pointerEvents: 'none', background: 'linear-gradient(115deg, rgba(255,255,255,0) 38%, rgba(255,255,255,0.28) 50%, rgba(255,255,255,0) 62%)', transform: `translateX(${interpolate(((f + 40) % 190) / 190, [0, 1], [-130, 130])}%)`}} /></div>
       {island && <div style={{position: 'absolute', left: w / 2 - 62, top: bezel + 12, width: 124, height: 34, borderRadius: 17, background: '#05060a'}} />}
     </div>
   );
@@ -164,4 +185,12 @@ export const FullCta: React.FC<{lines: Word[][]; sub: string; url: string; steps
       </div>
     </AbsoluteFill>
   );
+};
+
+// Cortina diagonal de luz que barre la pantalla en cada corte de escena
+export const Wipe: React.FC = () => {
+  const f = useCurrentFrame();
+  const p = ease(f, 0, 20, inOut);
+  const x = interpolate(p, [0, 1], [-1300, W + 500]);
+  return <div style={{position: 'absolute', left: 0, top: -300, width: 1000, height: H + 600, transform: `translateX(${x}px) skewX(-14deg)`, background: 'linear-gradient(90deg, rgba(26,109,245,0) 0%, rgba(26,109,245,0.5) 42%, rgba(160,205,255,0.95) 50%, rgba(26,109,245,0.5) 58%, rgba(26,109,245,0) 100%)', opacity: 0.9, pointerEvents: 'none'}} />;
 };

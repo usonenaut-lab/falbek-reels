@@ -1,7 +1,7 @@
 import React, {useEffect, useState} from 'react';
 import {AbsoluteFill, Sequence, continueRender, delayRender, staticFile} from 'remotion';
 import {loadFont} from '@remotion/fonts';
-import {Backdrop, Scene, Stepper} from './ui';
+import {Backdrop, Scene, Stepper, Wipe} from './ui';
 import {Timeline} from './tokens';
 
 const fonts: [string, string][] = [
@@ -21,6 +21,7 @@ export const ProVideo: React.FC<{tl: Timeline; render: (i: number, dur: number) 
         const from = Math.max(0, s.from - 6), end = Math.min(tl.total, s.to + 6);
         return <Sequence key={s.key} from={from} durationInFrames={end - from}><Scene bg={s.bg} dur={end - from}>{render(i, end - from)}</Scene></Sequence>;
       })}
+      {tl.scenes.slice(1).map((s) => <Sequence key={'w' + s.key} from={Math.max(0, s.from - 10)} durationInFrames={22}><Wipe /></Sequence>)}
       <Stepper steps={tl.steps} scenes={tl.scenes} total={tl.total} />
     </AbsoluteFill>
   );

@@ -1,22 +1,28 @@
-run 49968171499 2026-12-17T04:02:47Z
-Tema: Ejemplos ilustrativos de lo que podría hacer la web de un restaurante, una peluquería o un alojamiento rural (casos inventados) | escenas: 11 | historias: 3 | post: no
+run 50217626400 2026-12-18T03:48:05Z
+Tema: Tus clientes, tus datos: contacto directo y control de tus reservas, sin intermediarios | escenas: 9 | historias: 3 | post: 5 diapositivas
 paso: voz
 paso: render
 paso: audio
 paso: codificar
 Vídeo listo: {
-  file: '/home/runner/work/falbek-reels/falbek-reels/files/1597e33843dc2d1f.mp4',
-  seconds: 62.8,
-  frames: 1884
+  file: '/home/runner/work/falbek-reels/falbek-reels/files/cae2d77d433418fd.mp4',
+  seconds: 40,
+  frames: 1201
 }
-Imágenes listas: 3 historias, 0 diapositivas
-Disponible: https://usonenaut-lab.github.io/falbek-reels/videos/1597e33843dc2d1f.mp4 video/mp4 17419030
-Disponible: https://usonenaut-lab.github.io/falbek-reels/media/1597e33843dc2d1f/story1.jpg image/jpeg 115654
-Disponible: https://usonenaut-lab.github.io/falbek-reels/media/1597e33843dc2d1f/story2.jpg image/jpeg 134702
-Disponible: https://usonenaut-lab.github.io/falbek-reels/media/1597e33843dc2d1f/story3.jpg image/jpeg 134254
-Plan de hoy: {"day":4,"postDay":false,"reel_ig":"2026-12-17T08:00:00","reel_tt":"2026-12-17T16:00:00","post":"2026-12-17T13:46:00","stories":["2026-12-17T13:46:00","2026-12-17T17:08:00","2026-12-17T20:30:00"]}
-Enviado a Make: reel 2026-12-17T08:00:00
-Enviado a Make: story 2026-12-17T13:46:00
-Enviado a Make: story 2026-12-17T17:08:00
-Enviado a Make: story 2026-12-17T20:30:00
+Imágenes listas: 3 historias, 5 diapositivas
+Disponible: https://usonenaut-lab.github.io/falbek-reels/videos/cae2d77d433418fd.mp4 video/mp4 11855211
+Disponible: https://usonenaut-lab.github.io/falbek-reels/media/cae2d77d433418fd/story1.jpg image/jpeg 110920
+Disponible: https://usonenaut-lab.github.io/falbek-reels/media/cae2d77d433418fd/story2.jpg image/jpeg 135114
+Disponible: https://usonenaut-lab.github.io/falbek-reels/media/cae2d77d433418fd/story3.jpg image/jpeg 120704
+Disponible: https://usonenaut-lab.github.io/falbek-reels/media/cae2d77d433418fd/post1.jpg image/jpeg 100269
+Disponible: https://usonenaut-lab.github.io/falbek-reels/media/cae2d77d433418fd/post2.jpg image/jpeg 100715
+Disponible: https://usonenaut-lab.github.io/falbek-reels/media/cae2d77d433418fd/post3.jpg image/jpeg 109966
+Disponible: https://usonenaut-lab.github.io/falbek-reels/media/cae2d77d433418fd/post4.jpg image/jpeg 102448
+Disponible: https://usonenaut-lab.github.io/falbek-reels/media/cae2d77d433418fd/post5.jpg image/jpeg 105512
+Plan de hoy: {"day":5,"postDay":true,"reel_ig":"2026-12-18T07:00:00","reel_tt":"2026-12-18T12:00:00","post":"2026-12-18T11:45:00","stories":["2026-12-18T12:05:00","2026-12-18T15:10:00","2026-12-18T18:15:00"]}
+Enviado a Make: reel 2026-12-18T07:00:00
+Enviado a Make: post 2026-12-18T11:45:00
+Enviado a Make: story 2026-12-18T12:05:00
+Enviado a Make: story 2026-12-18T15:10:00
+Enviado a Make: story 2026-12-18T18:15:00
 Todo enviado a Make

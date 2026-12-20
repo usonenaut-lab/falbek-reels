@@ -1,22 +1,22 @@
-run 50437962754 2026-12-19T03:54:51Z
-Tema: Mitos sobre tener web: 'con Instagram basta' | escenas: 10 | historias: 3 | post: no
+run 50575916868 2026-12-20T03:51:36Z
+Tema: Tu web a medida: un diseño propio, con los colores, la tipografía y el estilo de tu negocio, que no se parezca a ninguna otra | escenas: 8 | historias: 3 | post: no
 paso: voz
 paso: render
 paso: audio
 paso: codificar
 Vídeo listo: {
-  file: '/home/runner/work/falbek-reels/falbek-reels/files/deb4595bbbf7f8d1.mp4',
-  seconds: 44.3,
-  frames: 1329
+  file: '/home/runner/work/falbek-reels/falbek-reels/files/52642fcde556797d.mp4',
+  seconds: 43.1,
+  frames: 1294
 }
 Imágenes listas: 3 historias, 0 diapositivas
-Disponible: https://usonenaut-lab.github.io/falbek-reels/videos/deb4595bbbf7f8d1.mp4 video/mp4 12848723
-Disponible: https://usonenaut-lab.github.io/falbek-reels/media/deb4595bbbf7f8d1/story1.jpg image/jpeg 98919
-Disponible: https://usonenaut-lab.github.io/falbek-reels/media/deb4595bbbf7f8d1/story2.jpg image/jpeg 120114
-Disponible: https://usonenaut-lab.github.io/falbek-reels/media/deb4595bbbf7f8d1/story3.jpg image/jpeg 114060
-Plan de hoy: {"day":6,"postDay":false,"reel_ig":"2026-12-19T10:30:00","reel_tt":"2026-12-19T18:00:00","post":"2026-12-19T15:00:00","stories":["2026-12-19T15:00:00","2026-12-19T17:30:00","2026-12-19T20:00:00"]}
-Enviado a Make: reel 2026-12-19T10:30:00
-Enviado a Make: story 2026-12-19T15:00:00
-Enviado a Make: story 2026-12-19T17:30:00
-Enviado a Make: story 2026-12-19T20:00:00
+Disponible: https://usonenaut-lab.github.io/falbek-reels/videos/52642fcde556797d.mp4 video/mp4 11245960
+Disponible: https://usonenaut-lab.github.io/falbek-reels/media/52642fcde556797d/story1.jpg image/jpeg 108736
+Disponible: https://usonenaut-lab.github.io/falbek-reels/media/52642fcde556797d/story2.jpg image/jpeg 116883
+Disponible: https://usonenaut-lab.github.io/falbek-reels/media/52642fcde556797d/story3.jpg image/jpeg 128736
+Plan de hoy: {"day":7,"postDay":false,"reel_ig":"2026-12-20T09:45:00","reel_tt":"2026-12-20T12:00:00","post":"2026-12-20T13:30:00","stories":["2026-12-20T13:30:00","2026-12-20T16:38:00","2026-12-20T19:46:00"]}
+Enviado a Make: reel 2026-12-20T09:45:00
+Enviado a Make: story 2026-12-20T13:30:00
+Enviado a Make: story 2026-12-20T16:38:00
+Enviado a Make: story 2026-12-20T19:46:00
 Todo enviado a Make

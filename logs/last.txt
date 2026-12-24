@@ -1,22 +1,22 @@
-run 51238205654 2026-12-23T03:49:02Z
-Tema: Fianza opcional: cómo proteger mesas o citas en fechas importantes pidiendo una pequeña fianza, solo cuando encaje | escenas: 9 | historias: 3 | post: no
+run 51500950706 2026-12-24T03:46:26Z
+Tema: Panel de gestión: ves todas las reservas del día de un vistazo, las confirmas o cancelas y llevas el control sin papeles. | escenas: 6 | historias: 3 | post: no
 paso: voz
 paso: render
 paso: audio
 paso: codificar
 Vídeo listo: {
-  file: '/home/runner/work/falbek-reels/falbek-reels/files/9cc8619f0c382006.mp4',
-  seconds: 40.5,
-  frames: 1214
+  file: '/home/runner/work/falbek-reels/falbek-reels/files/070f1cc7f0ae1723.mp4',
+  seconds: 27.7,
+  frames: 832
 }
 Imágenes listas: 3 historias, 0 diapositivas
-Disponible: https://usonenaut-lab.github.io/falbek-reels/videos/9cc8619f0c382006.mp4 video/mp4 12002359
-Disponible: https://usonenaut-lab.github.io/falbek-reels/media/9cc8619f0c382006/story1.jpg image/jpeg 119769
-Disponible: https://usonenaut-lab.github.io/falbek-reels/media/9cc8619f0c382006/story2.jpg image/jpeg 120725
-Disponible: https://usonenaut-lab.github.io/falbek-reels/media/9cc8619f0c382006/story3.jpg image/jpeg 112910
-Plan de hoy: {"day":3,"postDay":true,"reel_ig":"2026-12-23T09:00:00","reel_tt":"2026-12-23T14:00:00","post":"2026-12-23T14:00:00","stories":["2026-12-23T14:00:00","2026-12-23T17:38:00","2026-12-23T21:15:00"]}
-Enviado a Make: reel 2026-12-23T09:00:00
-Enviado a Make: story 2026-12-23T14:00:00
-Enviado a Make: story 2026-12-23T17:38:00
-Enviado a Make: story 2026-12-23T21:15:00
+Disponible: https://usonenaut-lab.github.io/falbek-reels/videos/070f1cc7f0ae1723.mp4 video/mp4 7632999
+Disponible: https://usonenaut-lab.github.io/falbek-reels/media/070f1cc7f0ae1723/story1.jpg image/jpeg 113492
+Disponible: https://usonenaut-lab.github.io/falbek-reels/media/070f1cc7f0ae1723/story2.jpg image/jpeg 116489
+Disponible: https://usonenaut-lab.github.io/falbek-reels/media/070f1cc7f0ae1723/story3.jpg image/jpeg 122335
+Plan de hoy: {"day":4,"postDay":false,"reel_ig":"2026-12-24T08:00:00","reel_tt":"2026-12-24T16:00:00","post":"2026-12-24T13:46:00","stories":["2026-12-24T13:46:00","2026-12-24T17:08:00","2026-12-24T20:30:00"]}
+Enviado a Make: reel 2026-12-24T08:00:00
+Enviado a Make: story 2026-12-24T13:46:00
+Enviado a Make: story 2026-12-24T17:08:00
+Enviado a Make: story 2026-12-24T20:30:00
 Todo enviado a Make

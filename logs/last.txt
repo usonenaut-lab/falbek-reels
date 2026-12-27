@@ -1,22 +1,22 @@
-run 51890669821 2026-12-26T03:52:50Z
-Tema: Que te encuentren en Google: una web bien estructurada con tus datos, horarios y ubicación | escenas: 9 | historias: 3 | post: no
+run 52050872494 2026-12-27T03:54:25Z
+Tema: Web en varios idiomas: castellano, euskera e inglés, para vecinos y visitantes | escenas: 9 | historias: 3 | post: no
 paso: voz
 paso: render
 paso: audio
 paso: codificar
 Vídeo listo: {
-  file: '/home/runner/work/falbek-reels/falbek-reels/files/7ead5ee82c89746b.mp4',
-  seconds: 50.1,
-  frames: 1503
+  file: '/home/runner/work/falbek-reels/falbek-reels/files/e30cb87d10089f08.mp4',
+  seconds: 40.9,
+  frames: 1227
 }
 Imágenes listas: 3 historias, 0 diapositivas
-Disponible: https://usonenaut-lab.github.io/falbek-reels/videos/7ead5ee82c89746b.mp4 video/mp4 13824470
-Disponible: https://usonenaut-lab.github.io/falbek-reels/media/7ead5ee82c89746b/story1.jpg image/jpeg 118168
-Disponible: https://usonenaut-lab.github.io/falbek-reels/media/7ead5ee82c89746b/story2.jpg image/jpeg 137462
-Disponible: https://usonenaut-lab.github.io/falbek-reels/media/7ead5ee82c89746b/story3.jpg image/jpeg 116420
-Plan de hoy: {"day":6,"postDay":false,"reel_ig":"2026-12-26T10:30:00","reel_tt":"2026-12-26T18:00:00","post":"2026-12-26T15:00:00","stories":["2026-12-26T15:00:00","2026-12-26T17:30:00","2026-12-26T20:00:00"]}
-Enviado a Make: reel 2026-12-26T10:30:00
-Enviado a Make: story 2026-12-26T15:00:00
-Enviado a Make: story 2026-12-26T17:30:00
-Enviado a Make: story 2026-12-26T20:00:00
+Disponible: https://usonenaut-lab.github.io/falbek-reels/videos/e30cb87d10089f08.mp4 video/mp4 11853414
+Disponible: https://usonenaut-lab.github.io/falbek-reels/media/e30cb87d10089f08/story1.jpg image/jpeg 116647
+Disponible: https://usonenaut-lab.github.io/falbek-reels/media/e30cb87d10089f08/story2.jpg image/jpeg 121096
+Disponible: https://usonenaut-lab.github.io/falbek-reels/media/e30cb87d10089f08/story3.jpg image/jpeg 114225
+Plan de hoy: {"day":7,"postDay":false,"reel_ig":"2026-12-27T09:45:00","reel_tt":"2026-12-27T12:00:00","post":"2026-12-27T13:30:00","stories":["2026-12-27T13:30:00","2026-12-27T16:38:00","2026-12-27T19:46:00"]}
+Enviado a Make: reel 2026-12-27T09:45:00
+Enviado a Make: story 2026-12-27T13:30:00
+Enviado a Make: story 2026-12-27T16:38:00
+Enviado a Make: story 2026-12-27T19:46:00
 Todo enviado a Make
